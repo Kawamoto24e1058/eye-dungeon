@@ -1,0 +1,36 @@
+﻿
+====================================
+Loading svelte-check in workspace: c:\Users\kharu\Project\eye-dungeon
+Getting Svelte diagnostics...
+
+c:\Users\kharu\Project\eye-dungeon\[32msrc\routes\calibration\+page.svelte[39m:3:34
+[31mError[39m: Cannot find module '$lib/tensorflow/faceLandmarks' or its corresponding type declarations. (ts)
+[36m    import { onMount, onDestroy } from "svelte";
+    import { faceDetector } from [35m"$lib/tensorflow/faceLandmarks"[36m;
+    import {
+[39m
+
+c:\Users\kharu\Project\eye-dungeon\[32msrc\routes\calibration\+page.svelte[39m:7:12
+[31mError[39m: Cannot find module '$lib/calibration/CalibrationManager' or its corresponding type declarations. (ts)
+[36m        calibrationPoints,
+    } from [35m"$lib/calibration/CalibrationManager"[36m;
+
+[39m
+
+c:\Users\kharu\Project\eye-dungeon\[32msrc\routes\calibration\+page.svelte[39m:35:35
+[31mError[39m: Parameter 'state' implicitly has an 'any' type. (ts)
+[36m
+    calibrationManager.subscribe(([35mstate[36m) => {
+        activePointIndex = state.activePointIndex;
+[39m
+
+c:\Users\kharu\Project\eye-dungeon\[32msrc\routes\calibration\+page.svelte[39m:49:38
+[31mError[39m: Parameter 'msg' implicitly has an 'any' type. (ts)
+[36m        try {
+            await faceDetector.load(([35mmsg[36m) => (loadingStatus = msg));
+            loadingStatus = "Camera Setup...";
+[39m
+
+====================================
+[31msvelte-check found 4 errors and 0 warnings in 1 file
+[39m
